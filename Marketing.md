@@ -1,3 +1,78 @@
+Optimal Reddit Posting Strategy for Soloist (AST Time Zone)
+
+Overview: Soloist is a new app idea blending daily journaling with AI-generated insights. To validate this idea, we’ll leverage Reddit’s tech and project communities without spamming. Below is an analysis of when and how to post on targeted subreddits for maximum visibility, tailored to Atlantic Standard Time (AST, Halifax). We include subreddit traffic patterns, ideal timing (in AST), content format tips, and tools for scheduling/analytics.
+
+Reddit Traffic Patterns and Timing (AST)
+
+Reddit’s global activity follows a daily cycle. Roughly 50% of Reddit’s users are US-based ￼, with a large portion of the rest in Europe and other regions. This means peak activity times tend to coincide with North American daytime and overlap European evening:
+	•	Weekday Mornings (EST/AST): Many sources note that early-day posts on Monday, Saturday, and Sunday (around 6–8 AM EST, which is 7–9 AM AST) see strong engagement ￼. On weekdays, morning traffic comes from U.S. users checking Reddit before/during work and Europeans in early afternoon. For example, 10–12 AM EST (11 AM–1 PM AST) is often cited as a sweet spot since it catches Europeans after work, East Coast lunch breaks, and West Coast morning ￼. Posting in these morning hours can tap multiple audiences at once.
+	•	Evenings: A second daily spike occurs in the evening (after work). On weekdays, roughly 5–8 PM EST (6–9 PM AST) sees another surge as users unwind ￼ ￼. For example, posts on Tuesday between 7–9 PM EST (8–10 PM AST) often perform well as people scroll after dinner ￼. However, late-night (post 11 PM AST) and very early morning (pre 6 AM AST) see minimal traffic ￼.
+	•	Weekends: Weekend patterns differ slightly. Saturdays show peak engagement a bit later in the morning (people sleep in) – e.g. around 10 AM–12 PM AST ￼. Sundays can be unpredictable; some analyses note no single “proven” peak on Sunday ￼, though late afternoon can work as users are online before the workweek starts.
+
+Time Zone Translation: Since you’re in AST (Halifax), you are 1 hour ahead of Eastern Time. So a Reddit post timed for peak US EST hours should be posted one hour later in AST. For instance, a 8 AM EST target = 9 AM AST. The table below summarizes optimal posting windows in AST for each target subreddit, factoring in these general patterns and each subreddit’s known activity trends.
+
+Subreddit-Specific Engagement Timing
+
+Each subreddit has its own rhythm depending on its audience’s location and habits ￼. Using analytics from tools like Later for Reddit and Delay for Reddit (which analyze top posts timing ￼), we can pinpoint ideal slots. Table 1 below lists recommended days/times (AST) for each subreddit and notes on their audience patterns:
+
+r/SideProject
+8–9 AM (morning)
+Mon (best), Tue
+Busy “side hustlers” browse early in the week. Monday morning (~8 AM AST) has high activity as users share weekend projects.
+r/ChatGPT
+10–11 AM (mid-morning); 2–3 PM (early aft)
+Mon, Tue
+Very active subreddit (global). Monday mid-morning (~10 AM AST) works well . Also consider Tuesday early afternoon (~2 PM AST) to catch US lunchtime and EU evening.
+r/OpenAI
+9–11 AM (morning)
+Mon, Thu
+Similar to r/ChatGPT (overlapping audience). Post in morning AST to catch work-hour engagement. Thursdays can be good if tied to OpenAI news (often announced mid-week).
+r/LocalLLM
+1–2 PM (midday); 9–10 AM (morning)
+Mon, Tue
+Niche AI dev community. One analysis showed Monday early afternoon and Tuesday mid-morning as peak slots . Stagger posts to hit both windows.
+r/ClaudeAI
+8–10 AM (morning)
+Tue, Wed
+Likely follows general AI subreddit pattern – morning AST (to align with US/EU daytime). Mid-week might see more engagement as users test Claude updates.
+r/Gemini
+8–10 AM (morning)
+Wed, Sat
+Small, emerging community (likely about Google’s Gemini AI). Try weekday morning, or Saturday mid-morning when enthusiasts have free time.
+r/graphic_design
+8 AM (morning) or 5–6 PM (evening)
+Mon, Wed
+Mixed global audience. One tool shows Mon 7–8 AM AST as active , but also Wed around 5 PM AST as a peak engagement time . Early week mornings and mid-week late afternoon both work here.
+r/Langchain
+9–10 AM (morning)
+Mon, Thu
+Developer-focused (US/EU). Morning AST (before coding starts) is effective. Possibly post new content on Thursdays when engagement picks up before weekend.
+r/programming
+9–11 AM (morning)
+Mon–Fri (esp. Mon/Tue)
+Large global subreddit. U.S. mornings (9 AM AST) overlap with evening in Asia and noon in Europe. Early in the workweek tends to see the most activity as new topics surface.
+r/LLMdevs
+10 AM (mid-morning)
+Tue, Fri
+Niche LLM developer community. Post mid-morning AST when devs are active online. Avoid Monday (to not collide with bigger AI subs); Tuesday or end-of-week Friday for fresh discussion.
+r/machinelearning
+12–1 PM (midday)
+Wed, Thu
+International audience (researchers, professionals). Late morning/early afternoon AST (noon) hits a sweet spot: Europe evening + US morning. Mid-week is ideal (community is busiest when work/research discussions peak).
+r/openaidev
+9–10 AM (morning)
+Thu, Fri
+Small developer subreddit for OpenAI. Align with OpenAI news cycles or releases (often mid-late week). Morning AST ensures overlap with US and European devs.
+r/RAG (Retrieval-Augmented Gen)
+10–11 AM (morning)
+Thu
+Very niche community. Fewer posts, so less competition – still, posting late morning AST on a weekday (e.g. Thur) maximizes visibility to the mostly US/EU tech audience.
+r/technology
+9–10 AM (morning)
+Mon–Thu (esp. Mon)
+Huge subreddit for tech news. Peak traffic in U.S. morning . Monday is excellent (users catch up on news), but any weekday around 9 AM AST is prime. Avoid late-day postings as mornings dominate tech news cycles.
+
+
 Table 1: Recommended posting times (AST) for each subreddit, with peak days. AST is Atlantic Standard/Daylight Time (Halifax). Adjust scheduling to these local times for maximum overlap with each community’s active hours.
 
 Note: These suggestions combine general Reddit peak data and specific subreddit analyses. Use them as a starting point – always verify against subreddit rules and recent activity. Tools like Delay for Reddit or Postpone can generate a heatmap of top post times for any subreddit ￼, which you can refine based on where your audience lives.
